@@ -11,3 +11,5 @@ PASSWORD = "admin123"
 TOKEN = 'xyz789'
 
 # small change
+
+API_KEY = 'test123'
