@@ -13,3 +13,5 @@ TOKEN = 'xyz789'
 # small change
 
 API_KEY = 'test123'
+
+SECRET = 'abc'
